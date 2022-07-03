@@ -2,10 +2,10 @@ Newlines, spaces and tabs all are converted down to the same token, so any progr
 
 # Keywords
 zsp will recognize the following keywords,  
-`if`, `loop`, `break`, `return`, `for`, `load`,`else`  
+`if` `loop` `break` `return` `for` `load` `else`  
 the following operators:  
-`<`,`<=`, `>`,`>=`,`==`,`!=`, `&&`, `||`, `!`, `/` , `+`, `-`, `*`, `^`,  
+`<` `<=` `>` `>=` `==` `!=` `&&` `||` `!` `/` `+` `-` `*` `^`  
 the following tokens:  
-`(`, `)`, `{`, `}`, `//`, `:`, `=`, `[`, `]`,  
+`(` `)` `{`, `}` `//` `:` `=` `[` `]`    
 and the following separators:  
-` `, `;`, `\n`, ``(end of file)
+` ` `;` `\n` ``(end of file)
