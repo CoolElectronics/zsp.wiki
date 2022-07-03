@@ -8,4 +8,4 @@ the following operators:
 the following tokens:  
 `(` `)` `{`, `}` `//` `:` `=` `[` `]`    
 and the following separators:  
-` ` `;` `\n` ``(end of file)
+` `  `;` `\n`
