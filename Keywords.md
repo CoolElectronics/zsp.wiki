@@ -5,7 +5,7 @@ zsp will recognize the following keywords,
 `if`, `loop`, `break`, `return`, `for`, `load`,`else`  
 the following operators:  
 `<`,`<=`, `>`,`>=`,`==`,`!=`, `&&`, `||`, `!`, `/` , `+`, `-`, `*`, `^`,
-and the following tokens:  
+the following tokens:  
 `(`, `)`, `{`, `}`, `//`, `:`, `=`, `[`, `]`,  
 and the following separators:  
 ` `, `;`, `\n`, ``(end of file)
