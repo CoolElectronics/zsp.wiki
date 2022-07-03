@@ -4,7 +4,7 @@ Newlines, spaces and tabs all are converted down to the same token, so any progr
 zsp will recognize the following keywords,  
 `if`, `loop`, `break`, `return`, `for`, `load`,`else`  
 the following operators:  
-`<`,`<=`, `>`,`>=`,`==`,`!=`, `&&`, `||`, `!`, `/` , `+`, `-`, `*`, `^`,
+`<`,`<=`, `>`,`>=`,`==`,`!=`, `&&`, `||`, `!`, `/` , `+`, `-`, `*`, `^`,  
 the following tokens:  
 `(`, `)`, `{`, `}`, `//`, `:`, `=`, `[`, `]`,  
 and the following separators:  
