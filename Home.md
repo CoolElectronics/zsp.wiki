@@ -1,2 +1,2 @@
-zsp is an impertive high level interpreted programming language, created mostly because I was bored.
+zsp is a multi-paradigm high level interpreted programming language, created mostly because I was bored.
 Here you will find instructions on how to create programs for this language, embed it into your own system, or make libraries for it.
